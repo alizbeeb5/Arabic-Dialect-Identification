@@ -38,12 +38,38 @@ The primary contrast is full VIB minus the stochastic baseline at 1K on Casablan
 - **Practical gain.** The direction replicates and the observed paired mean gain is at least 2 percentage points.
 - **Choice of penalty.** Report full VIB minus mean-only, mean-only minus baseline, and full VIB minus tuned decay with paired intervals. If mean-only improves on the baseline and the incremental benefit from full VIB is small or uncertain, carry mean-only forward as the simpler candidate. Report uncertainty in the difference directly.
 
+## Within-dialect corpus diagnostic
+
+Tabbara, Fahs, and Assaad study when an information bottleneck optimized at stationarity remains effective as a finite-state ergodic source approaches its stationary distribution. That result motivates asking how representations behave under a change of corpus. The guarantees rely on their Markov-source assumptions. [Tabbara et al.](https://arxiv.org/abs/2610.25952)
+
+After fitting the dialect heads, extract the 128-dimensional posterior means for the β=0, mean-only, and full-VIB arms. Reuse the three archived EXP-04 fit and holdout folds for every head seed and arm. The folds balance all 16 corpus-by-dialect cells, with 48 clips per cell for probe fitting and 16 for holdout. Verify clip membership in ADI-20 or Casablanca validation, and check group-ID separation using the archived assignments. Standardize on the probe fit fold and fit a logistic corpus classifier with `C=1`. Report held-out accuracy and AUROC for the balanced cohort and for each dialect. Compare arms within the same head seed and fold. Report recording-group metadata coverage alongside the scores.
+
+This diagnostic tests whether a gain in dialect macro-F1 accompanies a drop in corpus predictability. The scores measure what this probe recovers from the inference representation. The diagnostic uses development data and sits outside model selection and the primary replication decision rule.
+
 ## Execution and outputs
 
-Use the pilot's [KL-control notebook](../../notebooks/research/ADI20_E11_Layer20_KL_Controls_Kaggle.ipynb) as the implementation reference. Its historical draw loader and `dev200` selection need to be replaced for this replication. The cluster entry point and launch command are pending the runner adaptation. Cache preflight will count missing features for the five fresh draws and full source validation. Use the preflight and a timed smoke run to estimate extraction and head-fit GPU-hours and peak memory.
+Run the [KL-control notebook](../../notebooks/research/ADI20_E11_Layer20_KL_Controls_Kaggle.ipynb) in replication mode from the repository root. Place the pooled-feature cache or `adi20_research_cache.zip` under `inputs/` and the unchanged EXP-04 results archive at `inputs/adi20_research_20261128-120842-080928.zip`. Use an environment with the notebook's existing AraBEST dependencies, PyTorch, and Jupyter nbconvert.
 
-Save the run config, ordered draws, evaluation manifest checksums, cache report, fitted heads and standardizers, per-clip predictions, per-seed metrics, paired contrasts and intervals, selected decay, and timing and memory results under `results/E11-replication/`.
+```bash
+mkdir -p results/E11-replication
+E11_REPLICATION=1 \
+E11_BUDGETS=1000 \
+E11_RUNNER_COMMIT="$(git rev-parse HEAD)" \
+E11_CACHE_INPUT="$PWD/inputs" \
+E11_EXP04_ARCHIVE="$PWD/inputs/adi20_research_20261128-120842-080928.zip" \
+E11_OUTPUT_ROOT="$PWD/results/E11-replication" \
+jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=-1 \
+  --output E11-replication.executed.ipynb --output-dir "$PWD/results/E11-replication" \
+  notebooks/research/ADI20_E11_Layer20_KL_Controls_Kaggle.ipynb
+```
+
+Add `E11_PREFLIGHT_ONLY=1` to check the input coverage and archived folds before fitting. If preflight finds missing embeddings, supply compatible cached rows or use `E11_ENCODE_MISSING=1` with the project’s dataset access configured. The runner records feature-extraction time and peak CUDA memory when it encodes missing rows, and time and peak CUDA memory for each head fit. Cluster GPU-hour and memory estimates are pending the first measured run.
+
+Save the run config, ordered draws, evaluation manifest checksums, cache report, fitted heads and standardizers, per-clip predictions, per-seed metrics, paired contrasts and intervals, selected decay, timing and memory results, and corpus-probe predictions, metrics, and paired differences under `results/E11-replication/`.
 
 ## 4K follow-up
 
 Repeat the comparisons at 4,000 labels after the 1K run. Each 4K draw contains all 1,000 clips from its matching seed's 1K draw and adds 150 new clips per dialect. Verify subset membership by clip ID before fitting. Select weight decay at each budget using full ADI-20 validation. For each seed, subtract the 1K full-VIB gain over the stochastic baseline from its 4K gain. Report those paired differences and their clip-bootstrap interval using shared Casablanca validation resamples across both budgets. Report optimizer updates and effective passes over the data when interpreting the change in KL benefit.
+
+Use `E11_BUDGETS=1000,4000` for a joint run that produces the paired cross-budget interval. The joint run fits the 1K heads again on the same pinned draws.
+
