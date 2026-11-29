@@ -1,0 +1,199 @@
+{
+  "experiment": "mean-noise",
+  "arms": {
+    "deterministic_off": [
+      0.0,
+      0.0,
+      0.01
+    ],
+    "deterministic_on": [
+      0.01,
+      0.0,
+      0.01
+    ],
+    "fixed_off": [
+      0.0,
+      0.0,
+      0.01
+    ],
+    "fixed_on": [
+      0.01,
+      0.0,
+      0.01
+    ],
+    "shared_off": [
+      0.0,
+      0.0,
+      0.01
+    ],
+    "shared_on": [
+      0.01,
+      0.0,
+      0.01
+    ]
+  },
+  "noise_modes": {
+    "deterministic_off": "deterministic",
+    "deterministic_on": "deterministic",
+    "fixed_off": "fixed",
+    "fixed_on": "fixed",
+    "shared_off": "shared",
+    "shared_on": "shared"
+  },
+  "fixed_noise_std": 1.0,
+  "reference_run": "results/E11-replication/replication_20261129-145442-581922",
+  "budgets": [
+    1000
+  ],
+  "seeds": [
+    493,
+    494,
+    495,
+    496,
+    497
+  ],
+  "updates": 1000,
+  "batch_size": 256,
+  "training_examples_seen": {
+    "1000": 250000
+  },
+  "effective_passes": {
+    "1000": 250.0
+  },
+  "learning_rate": 0.001,
+  "encoder": {
+    "encoder": "arabest-rq-300m-6k",
+    "checkpoint": {
+      "repo_id": "Elyadata/AraBEST-RQ-300M-6k",
+      "revision": "dff453e2b5f72f76211a523b1050691967e5a59b",
+      "files": {
+        "model.ckpt": "2e9dc6347b93ed7b55c3847c68cfe25947ff4fe21aa7faa9fe5048f15c0ca35a",
+        "normalizer.ckpt": "30209fa89aad9f7fa007ea2ef17e33ba45c6eacbf7160b581d1946b49dfe6c04"
+      }
+    },
+    "architecture": {
+      "d_model": 848,
+      "nhead": 8,
+      "num_layers": 24,
+      "d_ffn": 2048
+    },
+    "feature_config": {
+      "encoder": "arabest-rq-300m-6k",
+      "checkpoint_revision": "dff453e2b5f72f76211a523b1050691967e5a59b",
+      "sample_rate_hz": 16000,
+      "channel_mix": "mean",
+      "resampler": "torchaudio.functional.resample:sinc_interp_hann",
+      "max_duration_sec": null,
+      "crop": "start",
+      "n_fft": 400,
+      "win_length_ms": 25,
+      "hop_length_ms": 10,
+      "n_mels": 80,
+      "normalization": "sentence",
+      "attention": "full",
+      "padding_invariant_batching": true,
+      "layers": "all",
+      "pooling": "mean",
+      "precision": "fp32",
+      "code_version": "acoustic-features-v2"
+    },
+    "feature_config_sha256": "e4b3c287854e40f9a54070de436754442225d1798d02c81956077742881f70bb",
+    "layer_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "layer_names": [
+      "frontend",
+      "conformer_1",
+      "conformer_2",
+      "conformer_3",
+      "conformer_4",
+      "conformer_5",
+      "conformer_6",
+      "conformer_7",
+      "conformer_8",
+      "conformer_9",
+      "conformer_10",
+      "conformer_11",
+      "conformer_12",
+      "conformer_13",
+      "conformer_14",
+      "conformer_15",
+      "conformer_16",
+      "conformer_17",
+      "conformer_18",
+      "conformer_19",
+      "conformer_20",
+      "conformer_21",
+      "conformer_22",
+      "conformer_23",
+      "conformer_24",
+      "final"
+    ],
+    "output_dim": 848,
+    "frame_shift_sec": 0.04
+  },
+  "tap": "conformer_20",
+  "latent_dim": 128,
+  "preprocessing_commit": "b64437a37e7eda2f1721a56860278640bf085bdd",
+  "runner_commit": "2528ee89b887a971611e4ae10ba6542ba1adba49+madry-patch",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.5.4",
+  "device": "cuda:0",
+  "cuda_device": "NVIDIA A100-PCIE-40GB",
+  "train_ids_sha256": {
+    "1000": {
+      "493": "3dc7c247126979775fc1ca5dc18797a9d57fdb1f643456e7814398f07a24d882",
+      "494": "a57cdf40f8d939adf13d53c8534c017c2546e1abd0cb6ae0720aaf5b46dcccd9",
+      "495": "87033699247035491ff2e2fffaf1a3619ba4556ba2ba4ed52691c2f41fbb41a8",
+      "496": "3d8a07622ceae503bbbdeaf9e33f81230f7bcc2de3b1ad91ff1814cd7c950214",
+      "497": "6fcc315d88aaac16fa6eef5ef21265d54abeca8439cd1fd591feceff50438f36"
+    },
+    "4000": {
+      "493": "6999a2ff0287ecd431b26f72c5f87ff0f4769cc5769afbb8318470f1c643a369",
+      "494": "dc2104574874234983f988b71c56927a737be8896251c2d3a7cd3fe984ea5681",
+      "495": "0c62cf7ef984fc1785267a1a50ee4b7c0150349ec6fa1a879ce050ec22d4b9a6",
+      "496": "ca234801bd75afa8c4fec6a14d990605b2adf34c80bb84c7de253cd8e9049dd7",
+      "497": "c89e0bb0ddc51afb2216afcc25c9f26119eb8a38df1d991bd2e915504079b9c1"
+    }
+  },
+  "eval_ids_sha256": {
+    "ADI20_dev_full": "6b770c43790c8c41f881628f8310c5005485a11c4f1b76ba3e0c44a6d2bffd0d",
+    "Casablanca_full6819": "11f1d20094ddf0c88338aa45549961be8d2ff53252f89f7285991c0830488790"
+  },
+  "manifest_sha256": {
+    "train": "56a75aa929e2a2c4592012954386cb3d91ff7f256a7004ebe7c4a776573ea4ba",
+    "dev": "525ecea4b39c504b28858ddbfaf0a954af703c91ae8edddb252a0a6f2c8d138b",
+    "casablanca_validation": "5ed7a36491ba6a41782302e1f3d31c3033b4d72ac18f1f7a2d04e85177dd064e"
+  },
+  "primary_contrast": "deterministic_mean_penalty",
+  "replication_rule": "Positive lower endpoint of the paired 95% clip interval and observed gain >= 2 pp for practical gain.",
+  "decay_selection": null,
+  "corpus_probe_fold_seeds": [],
+  "bootstrap_seed": 117,
+  "bootstrap_rounds": 2000
+}

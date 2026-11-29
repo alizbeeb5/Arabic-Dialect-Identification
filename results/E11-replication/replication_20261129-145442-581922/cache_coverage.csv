@@ -1,0 +1,4 @@
+cohort,rows,cached,to_encode,manifest_failures
+ADI-20 training draw union,4834,4834,0,0
+ADI20_dev_full,10806,10806,0,0
+Casablanca_full6819,6819,6818,0,1
