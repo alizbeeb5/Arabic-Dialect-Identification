@@ -1,0 +1,37 @@
+\definecolor{workflowedge}{HTML}{56718A}
+\definecolor{workflowpale}{HTML}{EDF3F8}
+\definecolor{workflowlight}{HTML}{F4F5F6}
+\newcommand{\workflownode}[4]{%
+  \begingroup
+  \setlength{\fboxsep}{0pt}%
+  \raisebox{\depth}{\fcolorbox{workflowedge}{#1}{%
+    \parbox[c][#3][c]{#2}{\centering\small #4}}}%
+  \endgroup
+}
+\begin{figure*}[t]
+  \centering
+  \setlength{\unitlength}{1pt}
+  \begin{picture}(466,120)
+    \put(0,77){\workflownode{workflowpale}{119pt}{42pt}{\textbf{Research question}\\[-1pt]Few labels, new corpus}}
+    \put(120,98){\color{workflowedge}\vector(1,0){13}}
+    \put(135,77){\workflownode{workflowpale}{154pt}{42pt}{\textbf{Matched VIB comparison}\\[-1pt]ADI-20 \(\to\) Casablanca\\[-1pt]\(+10.07\) / \(+3.43\) pp at 1K}}
+    \put(290,98){\color{workflowedge}\vector(1,0){13}}
+    \put(305,77){\workflownode{workflowpale}{160pt}{42pt}{\textbf{KL and noise ablations}\\[-1pt]Deterministic mean penalty\\[-1pt]\(+3.10\) pp at 1K}}
+    \put(385,77){\color{workflowedge}\line(0,-1){16}}
+    \put(71,61){\color{workflowedge}\line(1,0){323}}
+    \put(71,61){\color{workflowedge}\vector(0,-1){16}}
+    \put(233,61){\color{workflowedge}\vector(0,-1){16}}
+    \put(394,61){\color{workflowedge}\vector(0,-1){16}}
+    \put(0,9){\workflownode{workflowlight}{142pt}{34pt}{\textbf{Transfer validation}\\[-1pt]ARCADE scoring pending}}
+    \put(155,9){\workflownode{workflowlight}{155pt}{34pt}{\textbf{Mechanism follow-up}\\[-1pt]Corpus vs.\ random directions}}
+    \put(323,9){\workflownode{workflowlight}{142pt}{34pt}{\textbf{Temporal context}\\[-1pt]Short window vs.\ full clip}}
+  \end{picture}
+  \caption{Research workflow. Tabbara et al.\ motivate the question
+  about changing distributions, and Alemi et al.\ supply the
+  variational objective. The top row shows the completed study
+  through the mean-penalty ablation. VIB gains refer to original E11
+  and fresh Layer 20. The lower branches show proposed transfer, mechanism, and
+  temporal-context tests. Acoustic--text complementarity
+  is a subsequent question studied so far in a separate pilot.}
+  \label{fig:workflow}
+\end{figure*}
