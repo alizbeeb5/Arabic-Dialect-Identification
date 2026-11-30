@@ -1,0 +1,11 @@
+Q4. Can adding a direction turn one dialect into another?
+
+- Boundary: over all 380 ordered pairs, half of A's clips become B at a median α50 = 0.58 (0.5 = a clean boundary at the midpoint; α = 1 moves A's average onto B's). 0 pairs never reach 50% by α = 3.0.
+- Specificity at α = 1: 94% of clips land on the target dialect, 6% on a third dialect, 0% keep their label.
+- Random control: a random direction of the same length sends 0.9% of clips to the target, and moves 17% of clips off their dialect at all.
+- Shortest pushes (clip-spread units): OMA→UAE 0.66, KUW→QAT 0.77, UAE→OMA 0.80, KUW→UAE 0.81, OMA→KUW 0.83.
+- Push size and geography: median push 1.87 spreads for same-region pairs against 2.59 across regions (Mann-Whitney p = 4.5e-10); push vs capital distance Spearman ρ = +0.25 (Mantel p = 0.0196).
+- Routes: 291 pairs pass through a third dialect on the way (≥ 10% of clips). Going via that dialect's capital lengthens the trip by a median 1.16×, against 2.16× via a random other dialect (Wilcoxon p = 1.4e-41); 85% of those third dialects share a region with A or B.
+- MSA: pushing all dialect clips along the shared colloquial→MSA direction turns half of them into MSA at α50 = 1.01 (49% at α = 1; random 0.8%). Pushing MSA clips toward a dialect: α50 = 0.47 on average over the 19 dialects.
+- Robustness: α50 agrees across the three 16K heads with r = 0.99.
+- Caveat: the head is linear, so a large enough push always flips it. The evidence is specificity, the random control and the geography of the routes and push sizes.

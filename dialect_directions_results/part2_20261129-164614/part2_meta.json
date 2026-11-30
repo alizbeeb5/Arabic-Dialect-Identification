@@ -1,0 +1,44 @@
+{
+  "part": 2,
+  "created_utc": "20261129-164614",
+  "notebook": "notebooks/research/dialect_directions/Part2_Do_Directions_Follow_Geography.ipynb",
+  "part1_folder": "/content/drive/MyDrive/Arabic-Dialect-Identification-data/colab_runs/dialect_directions/part1_20261129-155329",
+  "part1_created_utc": "20261129-155329",
+  "layer": "conformer_16",
+  "settings": {
+    "seed": 490,
+    "permutations": 10000,
+    "geography": "great-circle km between capitals (MSA excluded)",
+    "mantel": "Spearman, one-sided, joint row/column permutation"
+  },
+  "results": {
+    "region_gap": 0.4219406716463744,
+    "region_p": 9.999000099990002e-05,
+    "ari": 0.7216253174448134,
+    "within_region_cosine": {
+      "MAGHREB": 0.21048399915990404,
+      "NILE": 0.10438057170307255,
+      "LEVANT": 0.4005215979341532,
+      "GULF": 0.33689344356479817
+    },
+    "geo_rho": 0.5924400604795161,
+    "geo_p": 9.999000099990002e-05,
+    "geo_rho_between_regions": 0.383497922159167,
+    "msa_first_component_share": 0.5370641532700294,
+    "msa_mean_pairwise_cosine": 0.49596844158191533,
+    "msa_residual_region_gap": 0.41864614153381763,
+    "msa_residual_region_p": 9.999000099990002e-05,
+    "confusion_rho": 0.523889919166685,
+    "confusion_p": 9.999000099990002e-05,
+    "confusion_source": "16K head, mean over seeds 490, 491, 492",
+    "split_half_r": 0.9400088432537929
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0"
+  },
+  "q2_answer": "Q2. Do the dialect directions follow geography?\n\n- Regions: same-region directions have mean cosine +0.30 against -0.12 for different regions (permutation p = 0.0001). The similarity tree matches the 7 regions with ARI 0.72.\n- Most similar pairs: KUW\u2013QAT +0.68, OMA\u2013UAE +0.66, LEB\u2013SYR +0.66, KUW\u2013UAE +0.64, ALG\u2013MOR +0.50.\n- Gulf: the six Gulf directions have mean cosine +0.34 with each other, against +0.24 inside the other multi-dialect regions. Mean Gulf region share 0.46.\n- Map distance: kilometres between capitals vs direction distance, Spearman \u03c1 = +0.59 (Mantel p = 0.0001, 19 dialects); \u03c1 = +0.38 on different-region pairs only.\n- MSA: one shared direction carries 54% of the 19 dialect \u2212 MSA vectors. Closest to MSA: JOR (d\u2032 2.8), LIB (d\u2032 3.4), BAH (d\u2032 3.5); farthest: OMA (5.0), YEM (5.1), UAE (5.5). After removing that shared direction, same-region minus different-region cosine is +0.42 (p = 0.0001).\n- Confusions (16K head, mean over seeds 490, 491, 492): direction cosine vs how often a pair is confused, Spearman \u03c1 = +0.52 (Mantel p = 0.0001).\n- Robustness: cosine maps from two halves of the training clips correlate at r = 0.94; the map in the 16K head's input space correlates with the layer-16 map at r = 0.97."
+}

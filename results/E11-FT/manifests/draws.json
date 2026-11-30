@@ -1,0 +1,62 @@
+{
+  "rule": "E11-replication: random.Random(seed).sample 200 usable clips per label in label order, first 50 per label, then shuffle",
+  "train_manifest_sha256": "56a75aa929e2a2c4592012954386cb3d91ff7f256a7004ebe7c4a776573ea4ba",
+  "seeds": {
+    "498": {
+      "clip_digest": "3e2106d2673abe88ae4d5907da052be56e68b0e9b65f93a3b116706c7b16381e",
+      "clips": 1000,
+      "per_label": 50
+    },
+    "493": {
+      "clip_digest": "3dc7c247126979775fc1ca5dc18797a9d57fdb1f643456e7814398f07a24d882",
+      "clips": 1000,
+      "per_label": 50
+    },
+    "494": {
+      "clip_digest": "a57cdf40f8d939adf13d53c8534c017c2546e1abd0cb6ae0720aaf5b46dcccd9",
+      "clips": 1000,
+      "per_label": 50
+    },
+    "495": {
+      "clip_digest": "87033699247035491ff2e2fffaf1a3619ba4556ba2ba4ed52691c2f41fbb41a8",
+      "clips": 1000,
+      "per_label": 50
+    },
+    "496": {
+      "clip_digest": "3d8a07622ceae503bbbdeaf9e33f81230f7bcc2de3b1ad91ff1814cd7c950214",
+      "clips": 1000,
+      "per_label": 50
+    },
+    "497": {
+      "clip_digest": "6fcc315d88aaac16fa6eef5ef21265d54abeca8439cd1fd591feceff50438f36",
+      "clips": 1000,
+      "per_label": 50
+    },
+    "499": {
+      "clip_digest": "10927068b3a5f553d2a9ec7ab738c7b3315b2c0b24d0eba9b4be7a99a4621e5e",
+      "clips": 1000,
+      "per_label": 50
+    },
+    "500": {
+      "clip_digest": "ec49710e140e200563ea7fc2368f814646796a02261156b86c727042973e2d95",
+      "clips": 1000,
+      "per_label": 50
+    },
+    "501": {
+      "clip_digest": "900848e207abdc7af4786b79474d14b6dcff7f341c8facf0787e5232413a648b",
+      "clips": 1000,
+      "per_label": 50
+    },
+    "502": {
+      "clip_digest": "7f99f2b03a5683e4b7052e2746792044eabbc32784868ea9a1049ad510e9b24a",
+      "clips": 1000,
+      "per_label": 50
+    },
+    "503": {
+      "clip_digest": "d8d252d04afce62157c49b092baa46f8301e69587d1e54aaf13cfbc21633cd31",
+      "clips": 1000,
+      "per_label": 50
+    }
+  },
+  "verified_against_replication": []
+}
