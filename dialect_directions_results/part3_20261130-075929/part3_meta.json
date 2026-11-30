@@ -1,0 +1,344 @@
+{
+  "part": 3,
+  "created_utc": "20261130-075929",
+  "notebook": "notebooks/research/dialect_directions/Part3_Remove_The_Directions.ipynb",
+  "part1_folder": "/content/drive/MyDrive/Arabic-Dialect-Identification-data/colab_runs/dialect_directions/part1_20261129-155329",
+  "part1_created_utc": "20261129-155329",
+  "layer": "conformer_16",
+  "readouts": {
+    "head16k_490": {
+      "title": "16K head (seed 490)",
+      "accuracy": 0.8320377568017768,
+      "balanced_accuracy": 0.8571705471241909,
+      "macro_f1": 0.8353928560954221
+    },
+    "head16k_491": {
+      "title": "16K head (seed 491)",
+      "accuracy": 0.8309272626318712,
+      "balanced_accuracy": 0.8553936363298256,
+      "macro_f1": 0.8341337970737527
+    },
+    "head16k_492": {
+      "title": "16K head (seed 492)",
+      "accuracy": 0.8337034980566352,
+      "balanced_accuracy": 0.8584719988198884,
+      "macro_f1": 0.8380095337652825
+    },
+    "layer16_probe": {
+      "title": "conformer_16 + logistic probe",
+      "accuracy": 0.7726263187118267,
+      "balanced_accuracy": 0.8024461732459777,
+      "macro_f1": 0.7786458291293112
+    }
+  },
+  "settings": {
+    "seed": 490,
+    "random_controls": 5,
+    "sparse_shares": [
+      0.01,
+      0.05,
+      0.1
+    ],
+    "retrained_readouts": [
+      "head16k_490",
+      "layer16_probe"
+    ],
+    "probe": "LogisticRegression(C=1, max_iter=1000)",
+    "nonlinear": {
+      "quadratic": "StandardScaler + LogisticRegression(C=1) on [z, z^2]",
+      "rbf": "StandardScaler + SVC(rbf, C=10, gamma=scale)"
+    },
+    "nonlinear_arms": [
+      "clean",
+      "remove_random_0",
+      "remove_dialect_directions",
+      "leace"
+    ],
+    "leace": "Ledoit-Wolf covariance for whitening"
+  },
+  "results": {
+    "alignment": [
+      {
+        "readout": "16K head (seed 490)",
+        "mean_principal_cosine": 0.4879301080591368,
+        "min_principal_cosine": 0.21346880025786505,
+        "random_baseline_mean": 0.12858992808637495,
+        "mean_cos_weight_vs_direction": 0.4716408597662012
+      },
+      {
+        "readout": "16K head (seed 491)",
+        "mean_principal_cosine": 0.4912977798488189,
+        "min_principal_cosine": 0.22352267651822488,
+        "random_baseline_mean": 0.1330156480303241,
+        "mean_cos_weight_vs_direction": 0.47592797246783364
+      },
+      {
+        "readout": "16K head (seed 492)",
+        "mean_principal_cosine": 0.49244707184377434,
+        "min_principal_cosine": 0.21683061584505145,
+        "random_baseline_mean": 0.13367854830533338,
+        "mean_cos_weight_vs_direction": 0.4771591525330045
+      }
+    ],
+    "remove_all": [
+      {
+        "readout": "head16k_490",
+        "family": "clean",
+        "frozen_balanced_accuracy": 0.8571705471241909,
+        "retrained_balanced_accuracy": 0.8030762245131575,
+        "quadratic_balanced_accuracy": 0.80827133571419,
+        "rbf_balanced_accuracy": 0.8121169864298576
+      },
+      {
+        "readout": "head16k_490",
+        "family": "remove_dialect_directions",
+        "frozen_balanced_accuracy": 0.10292837113853652,
+        "retrained_balanced_accuracy": 0.05,
+        "quadratic_balanced_accuracy": 0.35586227878456406,
+        "rbf_balanced_accuracy": 0.5680673650903476
+      },
+      {
+        "readout": "head16k_490",
+        "family": "remove_random",
+        "frozen_balanced_accuracy": 0.8537748853047236,
+        "retrained_balanced_accuracy": 0.8022455749708801,
+        "quadratic_balanced_accuracy": 0.8085582427539583,
+        "rbf_balanced_accuracy": 0.8117183441005194
+      },
+      {
+        "readout": "head16k_490",
+        "family": "remove_top_variance",
+        "frozen_balanced_accuracy": 0.50472090315077,
+        "retrained_balanced_accuracy": 0.6086894554943088,
+        "quadratic_balanced_accuracy": NaN,
+        "rbf_balanced_accuracy": NaN
+      },
+      {
+        "readout": "head16k_490",
+        "family": "leace",
+        "frozen_balanced_accuracy": 0.1379567222540101,
+        "retrained_balanced_accuracy": 0.05,
+        "quadratic_balanced_accuracy": 0.4004345435227773,
+        "rbf_balanced_accuracy": 0.5806533361339337
+      },
+      {
+        "readout": "head16k_490",
+        "family": "keep_only_dialect_directions",
+        "frozen_balanced_accuracy": 0.754979074145634,
+        "retrained_balanced_accuracy": 0.7661765676893915,
+        "quadratic_balanced_accuracy": NaN,
+        "rbf_balanced_accuracy": NaN
+      },
+      {
+        "readout": "head16k_491",
+        "family": "clean",
+        "frozen_balanced_accuracy": 0.8553936363298256,
+        "retrained_balanced_accuracy": NaN,
+        "quadratic_balanced_accuracy": NaN,
+        "rbf_balanced_accuracy": NaN
+      },
+      {
+        "readout": "head16k_491",
+        "family": "remove_dialect_directions",
+        "frozen_balanced_accuracy": 0.09958154723340074,
+        "retrained_balanced_accuracy": NaN,
+        "quadratic_balanced_accuracy": NaN,
+        "rbf_balanced_accuracy": NaN
+      },
+      {
+        "readout": "head16k_491",
+        "family": "remove_random",
+        "frozen_balanced_accuracy": 0.8547020563060965,
+        "retrained_balanced_accuracy": NaN,
+        "quadratic_balanced_accuracy": NaN,
+        "rbf_balanced_accuracy": NaN
+      },
+      {
+        "readout": "head16k_491",
+        "family": "remove_top_variance",
+        "frozen_balanced_accuracy": 0.5084666447894761,
+        "retrained_balanced_accuracy": NaN,
+        "quadratic_balanced_accuracy": NaN,
+        "rbf_balanced_accuracy": NaN
+      },
+      {
+        "readout": "head16k_491",
+        "family": "leace",
+        "frozen_balanced_accuracy": 0.1402558321905189,
+        "retrained_balanced_accuracy": NaN,
+        "quadratic_balanced_accuracy": NaN,
+        "rbf_balanced_accuracy": NaN
+      },
+      {
+        "readout": "head16k_491",
+        "family": "keep_only_dialect_directions",
+        "frozen_balanced_accuracy": 0.754761023099052,
+        "retrained_balanced_accuracy": NaN,
+        "quadratic_balanced_accuracy": NaN,
+        "rbf_balanced_accuracy": NaN
+      },
+      {
+        "readout": "head16k_492",
+        "family": "clean",
+        "frozen_balanced_accuracy": 0.8584719988198884,
+        "retrained_balanced_accuracy": NaN,
+        "quadratic_balanced_accuracy": NaN,
+        "rbf_balanced_accuracy": NaN
+      },
+      {
+        "readout": "head16k_492",
+        "family": "remove_dialect_directions",
+        "frozen_balanced_accuracy": 0.10382126053578844,
+        "retrained_balanced_accuracy": NaN,
+        "quadratic_balanced_accuracy": NaN,
+        "rbf_balanced_accuracy": NaN
+      },
+      {
+        "readout": "head16k_492",
+        "family": "remove_random",
+        "frozen_balanced_accuracy": 0.8557075491896183,
+        "retrained_balanced_accuracy": NaN,
+        "quadratic_balanced_accuracy": NaN,
+        "rbf_balanced_accuracy": NaN
+      },
+      {
+        "readout": "head16k_492",
+        "family": "remove_top_variance",
+        "frozen_balanced_accuracy": 0.5017892031524235,
+        "retrained_balanced_accuracy": NaN,
+        "quadratic_balanced_accuracy": NaN,
+        "rbf_balanced_accuracy": NaN
+      },
+      {
+        "readout": "head16k_492",
+        "family": "leace",
+        "frozen_balanced_accuracy": 0.14254182488985487,
+        "retrained_balanced_accuracy": NaN,
+        "quadratic_balanced_accuracy": NaN,
+        "rbf_balanced_accuracy": NaN
+      },
+      {
+        "readout": "head16k_492",
+        "family": "keep_only_dialect_directions",
+        "frozen_balanced_accuracy": 0.7547857029876557,
+        "retrained_balanced_accuracy": NaN,
+        "quadratic_balanced_accuracy": NaN,
+        "rbf_balanced_accuracy": NaN
+      },
+      {
+        "readout": "layer16_probe",
+        "family": "clean",
+        "frozen_balanced_accuracy": 0.8024461732459777,
+        "retrained_balanced_accuracy": 0.8024461732459777,
+        "quadratic_balanced_accuracy": 0.8079229198038596,
+        "rbf_balanced_accuracy": 0.8098039718016894
+      },
+      {
+        "readout": "layer16_probe",
+        "family": "remove_dialect_directions",
+        "frozen_balanced_accuracy": 0.05911250163388178,
+        "retrained_balanced_accuracy": 0.05,
+        "quadratic_balanced_accuracy": 0.37435068197194965,
+        "rbf_balanced_accuracy": 0.5670898757427817
+      },
+      {
+        "readout": "layer16_probe",
+        "family": "remove_random",
+        "frozen_balanced_accuracy": 0.8020408337451638,
+        "retrained_balanced_accuracy": 0.8029929411540703,
+        "quadratic_balanced_accuracy": 0.8069701105401256,
+        "rbf_balanced_accuracy": 0.8090982112455907
+      },
+      {
+        "readout": "layer16_probe",
+        "family": "remove_top_variance",
+        "frozen_balanced_accuracy": 0.331001466863737,
+        "retrained_balanced_accuracy": 0.5335641702367392,
+        "quadratic_balanced_accuracy": NaN,
+        "rbf_balanced_accuracy": NaN
+      },
+      {
+        "readout": "layer16_probe",
+        "family": "leace",
+        "frozen_balanced_accuracy": 0.0669274944511945,
+        "retrained_balanced_accuracy": 0.05,
+        "quadratic_balanced_accuracy": 0.42315375619555484,
+        "rbf_balanced_accuracy": 0.5777985212692427
+      },
+      {
+        "readout": "layer16_probe",
+        "family": "keep_only_dialect_directions",
+        "frozen_balanced_accuracy": 0.7392945422259685,
+        "retrained_balanced_accuracy": 0.7677566533662581,
+        "quadratic_balanced_accuracy": NaN,
+        "rbf_balanced_accuracy": NaN
+      }
+    ],
+    "nonlinear_control": [
+      {
+        "synthetic_dialects_differ_in": "spread",
+        "linear": 0.05,
+        "quadratic": 1.0,
+        "rbf": 0.7585
+      },
+      {
+        "synthetic_dialects_differ_in": "averages",
+        "linear": 0.05,
+        "quadratic": 0.04950000000000001,
+        "rbf": 0.05150000000000001
+      }
+    ],
+    "remove_one_mean_own_change": {
+      "head16k_490": -0.7867817726749304,
+      "head16k_491": -0.7849822961432668,
+      "head16k_492": -0.7834557681344503,
+      "layer16_probe": -0.7792878353009743
+    },
+    "sparse": [
+      {
+        "share_of_units": 0.01,
+        "k": 8,
+        "coverage_top": 0.07746292847938725,
+        "coverage_random": 0.010135974419378977,
+        "own_recall_change_top_units": -0.023186494712672957,
+        "own_recall_change_random_units": 0.0012947737546144145,
+        "own_recall_change_whole_direction": -0.7792878353009742,
+        "other_abs_change_top_units": 0.004067492569160374,
+        "other_abs_change_random_units": 0.004118115594876697,
+        "other_abs_change_whole_direction": 0.0191225133429724
+      },
+      {
+        "share_of_units": 0.05,
+        "k": 42,
+        "coverage_top": 0.2759617267300435,
+        "coverage_random": 0.04578670075079357,
+        "own_recall_change_top_units": -0.13219578621367398,
+        "own_recall_change_random_units": -0.0035318423480294263,
+        "own_recall_change_whole_direction": -0.7792878353009742,
+        "other_abs_change_top_units": 0.010537020526156602,
+        "other_abs_change_random_units": 0.009919462961931753,
+        "other_abs_change_whole_direction": 0.0191225133429724
+      },
+      {
+        "share_of_units": 0.1,
+        "k": 85,
+        "coverage_top": 0.4401961650261474,
+        "coverage_random": 0.10205335848025672,
+        "own_recall_change_top_units": -0.22736159541113637,
+        "own_recall_change_random_units": -0.004681352514534304,
+        "own_recall_change_whole_direction": -0.7792878353009742,
+        "other_abs_change_top_units": 0.015565565145296483,
+        "other_abs_change_random_units": 0.014769096140428178,
+        "other_abs_change_whole_direction": 0.0191225133429724
+      }
+    ]
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0"
+  },
+  "q3_answer": "Q3. Does the classifier depend on the dialect directions? What happens when we remove them?\n\n- Alignment: the 16K head's decision space overlaps the 19 dialect directions with mean principal cosine 0.49 (random baseline 0.13); each dialect's head weight points along its direction with mean cosine 0.47.\n- Removing the 19 dialect directions: the frozen 16K head goes from 85.7% to 10.3% balanced accuracy (chance 5%). Removing 19 random directions: 85.4%; the 19 highest-variance directions: 50.5%.\n- Retrained linear classifier after removal: 5.0% (after LEACE 5.0%). This is expected by construction, because both edits make the dialect averages identical on the training clips. It is a sanity check, not evidence.\n- Retrained quadratic classifier on the 16K head's input: 80.8% unedited, 80.9% after removing 19 random directions, 35.6% after removing the 19 dialect directions, 40.0% after LEACE. At conformer_16: 80.8% unedited, 37.4% after removal. Synthetic control: 100.0% when the information hides in the spread, 5.0% when only the averages differ.\n- Retrained RBF SVM classifier on the 16K head's input: 81.2% unedited, 81.2% after removing 19 random directions, 56.8% after removing the 19 dialect directions, 58.1% after LEACE. At conformer_16: 81.0% unedited, 56.7% after removal. Synthetic control: 75.8% when the information hides in the spread, 5.2% when only the averages differ.\n- Keeping only the 19 directions: frozen 16K head 75.5%, retrained 76.6%.\n- One direction at a time (16K head): a dialect's recall changes by -78.7% on average when its own direction is removed; other dialects change by 1.5% (mean absolute). Gulf: BAH 89%\u219215% (to MAU 13%, KSA 11%, UAE 11%); KSA 84%\u21922% (to LIB 17%, UAE 12%, KUW 10%); KUW 67%\u21921% (to OMA 19%, IRA 15%, YEM 13%); OMA 62%\u219235% (to IRA 12%, SUD 11%, KUW 10%); QAT 60%\u21928% (to KUW 23%, TUN 16%, MSA 9%); UAE 72%\u21926% (to BAH 15%, QAT 11%, KUW 11%).\n- Few units or spread out (conformer_16): the top 5% of units (42) cover 28% of a direction on average (random 5%). Zeroing them changes the dialect's recall by -13.2%, against -77.9% for removing the single direction and -0.4% for random units."
+}

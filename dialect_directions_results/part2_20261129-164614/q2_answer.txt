@@ -1,0 +1,9 @@
+Q2. Do the dialect directions follow geography?
+
+- Regions: same-region directions have mean cosine +0.30 against -0.12 for different regions (permutation p = 0.0001). The similarity tree matches the 7 regions with ARI 0.72.
+- Most similar pairs: KUW–QAT +0.68, OMA–UAE +0.66, LEB–SYR +0.66, KUW–UAE +0.64, ALG–MOR +0.50.
+- Gulf: the six Gulf directions have mean cosine +0.34 with each other, against +0.24 inside the other multi-dialect regions. Mean Gulf region share 0.46.
+- Map distance: kilometres between capitals vs direction distance, Spearman ρ = +0.59 (Mantel p = 0.0001, 19 dialects); ρ = +0.38 on different-region pairs only.
+- MSA: one shared direction carries 54% of the 19 dialect − MSA vectors. Closest to MSA: JOR (d′ 2.8), LIB (d′ 3.4), BAH (d′ 3.5); farthest: OMA (5.0), YEM (5.1), UAE (5.5). After removing that shared direction, same-region minus different-region cosine is +0.42 (p = 0.0001).
+- Confusions (16K head, mean over seeds 490, 491, 492): direction cosine vs how often a pair is confused, Spearman ρ = +0.52 (Mantel p = 0.0001).
+- Robustness: cosine maps from two halves of the training clips correlate at r = 0.94; the map in the 16K head's input space correlates with the layer-16 map at r = 0.97.

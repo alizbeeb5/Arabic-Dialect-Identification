@@ -1,0 +1,160 @@
+{
+  "part": 1,
+  "created_utc": "20261129-155329",
+  "notebook": "notebooks/research/dialect_directions/Part1_Is_Each_Dialect_A_Direction.ipynb",
+  "repo_commit": "b64437a37e7eda2f1721a56860278640bf085bdd",
+  "encoder": {
+    "checkpoint": "Elyadata/AraBEST-RQ-300M-6k",
+    "revision": "dff453e2b5f72f76211a523b1050691967e5a59b",
+    "feature_code_version": "acoustic-features-v2",
+    "frozen": true,
+    "cached_layers": "all",
+    "pooling": "mean",
+    "feature_dim": 848,
+    "precision": "fp32",
+    "max_duration_sec": null
+  },
+  "feature_provenance_sha256": "e4b3c287854e40f9a54070de436754442225d1798d02c81956077742881f70bb",
+  "labels": [
+    "MSA",
+    "BAH",
+    "TUN",
+    "ALG",
+    "EGY",
+    "IRA",
+    "JOR",
+    "KSA",
+    "KUW",
+    "LEB",
+    "LIB",
+    "MAU",
+    "MOR",
+    "OMA",
+    "PAL",
+    "QAT",
+    "SUD",
+    "SYR",
+    "UAE",
+    "YEM"
+  ],
+  "layer_names": [
+    "frontend",
+    "conformer_1",
+    "conformer_2",
+    "conformer_3",
+    "conformer_4",
+    "conformer_5",
+    "conformer_6",
+    "conformer_7",
+    "conformer_8",
+    "conformer_9",
+    "conformer_10",
+    "conformer_11",
+    "conformer_12",
+    "conformer_13",
+    "conformer_14",
+    "conformer_15",
+    "conformer_16",
+    "conformer_17",
+    "conformer_18",
+    "conformer_19",
+    "conformer_20",
+    "conformer_21",
+    "conformer_22",
+    "conformer_23",
+    "conformer_24",
+    "final"
+  ],
+  "regions": {
+    "MAGHREB": "TUN ALG MOR LIB MAU",
+    "NILE": "EGY SUD",
+    "LEVANT": "LEB SYR JOR PAL",
+    "GULF": "KSA KUW QAT BAH UAE OMA",
+    "IRAQ": "IRA",
+    "YEMEN": "YEM",
+    "MSA": "MSA"
+  },
+  "region_order": [
+    "MAGHREB",
+    "NILE",
+    "LEVANT",
+    "IRAQ",
+    "GULF",
+    "YEMEN",
+    "MSA"
+  ],
+  "new_corpus_dialects": [
+    "BAH",
+    "TUN",
+    "MSA"
+  ],
+  "best_layer": {
+    "index": 16,
+    "name": "conformer_16",
+    "chosen_by": "grouped 5-fold nearest-centroid accuracy on the fit set"
+  },
+  "fit_set": {
+    "name": "train_scaling_2000",
+    "sha256": "41514213e14bfbd82d4fbf8cfe6eae04a2faf4f878509a15758f431dc41f7929",
+    "clips": 2000,
+    "groups": 2000
+  },
+  "dev": {
+    "sha256": "525ecea4b39c504b28858ddbfaf0a954af703c91ae8edddb252a0a6f2c8d138b",
+    "clips": 10806
+  },
+  "space": "per-layer z-score with fit-set statistics",
+  "heads": {
+    "source": "/content/drive/MyDrive/Arabic-Dialect-Identification-data/colab_inputs/adi20_8k_vs_16k_results.zip",
+    "seeds": [
+      490,
+      491,
+      492
+    ],
+    "checks": [
+      {
+        "seed": 490,
+        "pilot200_accuracy": 0.905,
+        "archived": 0.905,
+        "dev_accuracy": 0.8320377568017768,
+        "dev_balanced_accuracy": 0.8571705471241909,
+        "dev_macro_f1": 0.8353928560954221
+      },
+      {
+        "seed": 491,
+        "pilot200_accuracy": 0.885,
+        "archived": 0.885,
+        "dev_accuracy": 0.8309272626318712,
+        "dev_balanced_accuracy": 0.8553936363298256,
+        "dev_macro_f1": 0.8341337970737527
+      },
+      {
+        "seed": 492,
+        "pilot200_accuracy": 0.905,
+        "archived": 0.905,
+        "dev_accuracy": 0.8337034980566352,
+        "dev_balanced_accuracy": 0.8584719988198884,
+        "dev_macro_f1": 0.8380095337652825
+      }
+    ]
+  },
+  "casablanca_validation": {
+    "included": false,
+    "sha256": "5ed7a36491ba6a41782302e1f3d31c3033b4d72ac18f1f7a2d04e85177dd064e",
+    "clips": 0
+  },
+  "settings": {
+    "seed": 490,
+    "probe": "LogisticRegression(C=1, max_iter=1000)",
+    "lda": "LinearDiscriminantAnalysis(lsqr, shrinkage=auto, uniform priors)"
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "torch": "2.14.1+cu130",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0"
+  },
+  "q1_answer": "Q1. Is each dialect a direction in frozen AraBEST, and at which layer is it clearest?\n\n- Layer: conformer_16 (index 16), chosen by grouped 5-fold CV on the 2,000 training clips (train_scaling_2000). Mean dev AUC is within 0.01 of its maximum from conformer_16 to conformer_17.\n- Separation at conformer_16: mean dev AUC 0.953; 17 of 20 dialects reach 0.90. Weakest: OMA 0.789, QAT 0.807, KUW 0.880, UAE 0.925.\n- Classifying by the 20 centroids alone: 72.2% dev balanced accuracy, against 80.2% for a logistic probe on the same clips (90% of it) and 80.3% for shrinkage LDA.\n- Stability: directions from two halves of the training clips agree with mean cosine 0.93 (lowest QAT 0.86).\n- The trained 16K head's largest layer weights: conformer_16 28%, conformer_19 16%, conformer_17 10%."
+}

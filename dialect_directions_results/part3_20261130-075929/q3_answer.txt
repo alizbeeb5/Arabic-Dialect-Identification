@@ -1,0 +1,10 @@
+Q3. Does the classifier depend on the dialect directions? What happens when we remove them?
+
+- Alignment: the 16K head's decision space overlaps the 19 dialect directions with mean principal cosine 0.49 (random baseline 0.13); each dialect's head weight points along its direction with mean cosine 0.47.
+- Removing the 19 dialect directions: the frozen 16K head goes from 85.7% to 10.3% balanced accuracy (chance 5%). Removing 19 random directions: 85.4%; the 19 highest-variance directions: 50.5%.
+- Retrained linear classifier after removal: 5.0% (after LEACE 5.0%). This is expected by construction, because both edits make the dialect averages identical on the training clips. It is a sanity check, not evidence.
+- Retrained quadratic classifier on the 16K head's input: 80.8% unedited, 80.9% after removing 19 random directions, 35.6% after removing the 19 dialect directions, 40.0% after LEACE. At conformer_16: 80.8% unedited, 37.4% after removal. Synthetic control: 100.0% when the information hides in the spread, 5.0% when only the averages differ.
+- Retrained RBF SVM classifier on the 16K head's input: 81.2% unedited, 81.2% after removing 19 random directions, 56.8% after removing the 19 dialect directions, 58.1% after LEACE. At conformer_16: 81.0% unedited, 56.7% after removal. Synthetic control: 75.8% when the information hides in the spread, 5.2% when only the averages differ.
+- Keeping only the 19 directions: frozen 16K head 75.5%, retrained 76.6%.
+- One direction at a time (16K head): a dialect's recall changes by -78.7% on average when its own direction is removed; other dialects change by 1.5% (mean absolute). Gulf: BAH 89%→15% (to MAU 13%, KSA 11%, UAE 11%); KSA 84%→2% (to LIB 17%, UAE 12%, KUW 10%); KUW 67%→1% (to OMA 19%, IRA 15%, YEM 13%); OMA 62%→35% (to IRA 12%, SUD 11%, KUW 10%); QAT 60%→8% (to KUW 23%, TUN 16%, MSA 9%); UAE 72%→6% (to BAH 15%, QAT 11%, KUW 11%).
+- Few units or spread out (conformer_16): the top 5% of units (42) cover 28% of a direction on average (random 5%). Zeroing them changes the dialect's recall by -13.2%, against -77.9% for removing the single direction and -0.4% for random units.

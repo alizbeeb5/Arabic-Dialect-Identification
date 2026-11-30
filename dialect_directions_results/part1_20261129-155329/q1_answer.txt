@@ -1,0 +1,7 @@
+Q1. Is each dialect a direction in frozen AraBEST, and at which layer is it clearest?
+
+- Layer: conformer_16 (index 16), chosen by grouped 5-fold CV on the 2,000 training clips (train_scaling_2000). Mean dev AUC is within 0.01 of its maximum from conformer_16 to conformer_17.
+- Separation at conformer_16: mean dev AUC 0.953; 17 of 20 dialects reach 0.90. Weakest: OMA 0.789, QAT 0.807, KUW 0.880, UAE 0.925.
+- Classifying by the 20 centroids alone: 72.2% dev balanced accuracy, against 80.2% for a logistic probe on the same clips (90% of it) and 80.3% for shrinkage LDA.
+- Stability: directions from two halves of the training clips agree with mean cosine 0.93 (lowest QAT 0.86).
+- The trained 16K head's largest layer weights: conformer_16 28%, conformer_19 16%, conformer_17 10%.
