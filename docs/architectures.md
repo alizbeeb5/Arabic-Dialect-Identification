@@ -42,7 +42,6 @@ Both stochastic heads use the posterior mean for prediction. The expected KL upp
 | Jais direct tagging | [Baseline](jais_pilot.md) generates a dialect tag with the Jais speech model |
 | Jais transcripts + TF-IDF | [Text baseline](transcript_tfidf.md) uses word/character TF-IDF and logistic regression |
 | Acoustic–text fusion | [Balanced-cohort notebook](../notebooks/pilots/ADI20_4K_8K_Casablanca_Fusion_Kaggle.ipynb) combines the audio log-probabilities with 1.3 times the text log-probabilities. Missing usable text falls back to the audio scores |
-| Attention pooling and fine-tuning | [A/B/C prototype](https://github.com/alizbeeb5/Arabic-Dialect-Identification/pull/18) contains frozen mean pooling, frozen masked attention with an MLP, and the same attention head with a trainable encoder. The branch reports implementation checks and has no full-data dialect score |
-| Binary verifier | [Earlier proposed comparison](verifier_experiment.md). E11 is the current research focus |
+| Attention pooling | [Matched comparison with mean pooling](../reports/madrylab_batch1.md). |
 
 Layer probes measure what a chosen classifier can recover. Nonlinear layers can make a cue more accessible to a linear probe even as total information cannot increase along the encoder. A learned mixture can approximate any of its single-layer probes by concentrating on one layer. Its performance on held-out corpora remains an empirical question.

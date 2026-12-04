@@ -155,23 +155,6 @@ speech classification cost. Preserve raw generation diagnostics separately from 
 targets and prediction tags to prevent target leakage. Coordinate one cache writer or safe
 per-worker locations on the external team's storage.
 
-## Proposed next experiments (for the Week 2 review)
-
-1. **Optimization-controlled acoustic classifier versus verifier.** Expected failure mechanism:
-   the current head is under-trained, so a comparison at 60 updates would confound optimization
-   with objective design. Freeze the same cache, predeclare an update budget using training-only
-   evidence, and give both arms matched selection budgets. Follow [the controlled specification](../docs/verifier_experiment.md),
-   with any budget amendment recorded before running the comparison.
-2. **Training-size test for the text branch, then a controlled combination test if warranted.**
-   Expected failure mechanism: sparse lexical features memorize a tiny transcript set. Reuse
-   cached texts; choose sizes/hyperparameters on training-only folds and keep the dev denominator.
-   Complementary errors motivate investigation, but hard-tag Jais lacks calibrated class scores;
-   a fusion rule must be specified and validated independently before claiming gains.
-3. **Separate-source development evaluation and long-clip execution check.** Expected failure
-   mechanisms: source/register cues inflate in-source performance, and long clips exceed memory.
-   Audit/freeze Casablanca validation under the existing protocol and test the longest intended
-   audio inputs before handing over a full extraction job. Do not tune on final test labels.
-
 ## Reproduce this analysis
 
 From a checkout containing this report and its small prediction evidence files:

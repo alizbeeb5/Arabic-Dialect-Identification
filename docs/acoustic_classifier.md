@@ -1,8 +1,7 @@
 # Task 12: frozen-encoder acoustic classifier
 
 Linear: [EEC-16 / W1-12](https://linear.app/eece490/issue/EEC-16/w1-12-train-and-evaluate-the-frozen-encoder-acoustic-classifier).
-Purpose: the first learned acoustic model, and the matched classifier reference for the
-verifier experiment ([verifier_experiment.md](verifier_experiment.md)). Results:
+This pilot evaluated a linear classifier on frozen AraBEST features. Results:
 [../reports/acoustic_classifier_pilot_review.md](../reports/acoustic_classifier_pilot_review.md).
 
 **Result role:** pilot reference on the frozen split `w1-07-pilot-v1-e61cd569ac7b`. The development

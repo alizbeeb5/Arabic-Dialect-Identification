@@ -199,7 +199,7 @@ Checks this suggests adding to our parts:
 - **Attention pooling is out.** Centroids of attention-pooled features would be circular (the
   attention is trained on dialect labels), so mean pooling is used throughout.
 - **Do not pick models from these results.** The analysis explains the representation; model
-  choice stays with the full-data runs ([future_experiments.md](future_experiments.md)).
+  choice stays with the full-data runs.
 
 ## References
 

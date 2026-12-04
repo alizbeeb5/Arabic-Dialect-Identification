@@ -14,8 +14,7 @@ Pipeline
   4. Write all 20 dev logits in canonical label order, the learning curve and checkpoint,
      then score the predictions with the shared evaluator.
 
-The head is the matched classifier reference for the verifier experiment
-(docs/verifier_experiment.md); the dev pilot is in-source ADI-20, not out-of-domain.
+The development pilot measures in-source ADI-20 performance.
 
 Exit codes: 0 completed with no clip failures, 2 completed with explicit clip failures,
 1 setup/contract error or failed overfit gate.
