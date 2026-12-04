@@ -2,11 +2,11 @@
 
 Ali Zbeeb · Fatima Karnib · Haidar Madi
 
-American University of Beirut · EECE 490 · Path B (research)
+American University of Beirut · EECE 490
 
 Does a variational information bottleneck (VIB) help a dialect classifier transfer to a new speech collection when labeled source audio is scarce? We train matched classifier heads on frozen AraBEST features from ADI-20 Micro and evaluate them on Casablanca validation. A speech archive could use this evidence to prioritize which tagging models to test before spending money on annotation or asking reviewers to correct dialect labels.
 
-[Course manuscript](paper/ADI20_Paper_Draft.pdf) · [Research rubric evidence](docs/course-submission.md) · [Reproduction and model access](docs/reproduction.md)
+[Course manuscript](paper/ADI20_Paper_Draft.pdf) · [Final presentation](presentation/EECE490_10_Minute_Talk.pdf) · [Reproduction and model access](docs/reproduction.md)
 
 ## Main results
 
@@ -32,17 +32,21 @@ cd Arabic-Dialect-Identification
 python scripts/replay_e11.py
 ```
 
-This recomputes accuracy, macro-F1, and coverage from 105 fresh-run confusion matrices, checks source-only AdamW selection and paired effects, and recalculates the original E11 gains from archived per-seed scores. For a GPU refit, follow the [Kaggle or Colab setup](docs/reproduction.md). The notebooks specify the pinned AraBEST checkpoint, dataset revisions, and feature-cache options. Head checkpoints can be regenerated from the runs. The [rubric evidence guide](docs/course-submission.md#reproduction-status) documents the archived inputs and the limits of exact replay.
+This recomputes accuracy, macro-F1, and coverage from 105 fresh-run confusion matrices, checks source-only AdamW selection and paired effects, and recalculates the original E11 gains from archived per-seed scores. For a GPU refit, follow the [Kaggle or Colab setup](docs/reproduction.md). The notebooks specify the pinned AraBEST checkpoint, dataset revisions, and feature-cache options. Head checkpoints can be regenerated from the runs. The reproduction guide lists the archived inputs and explains which results can be replayed from a fresh clone.
 
 ## Project structure
 
 | Location | Contents |
 | --- | --- |
-| [paper/](paper/) | Named course manuscript and LaTeX source |
+| [paper/](paper/) and [presentation/](presentation/) | Named course manuscript, LaTeX source, and final presentation PDF |
 | [results/](results/) and [reports/](reports/) | Per-seed results, confusion matrices, paired comparisons, and cohort audits |
 | [notebooks/research/](notebooks/research/) and [experiments/specs/](experiments/specs/) | GPU workflows and matched experiment protocols |
 | [src/](src/), [configs/](configs/), and [tests/](tests/) | Data preparation, baseline and model code, evaluator, and software checks |
 | [data/manifests/](data/manifests/) and [environments/](environments/) | Published cohort metadata and runtime dependencies |
 | [NADI-49.66/](NADI-49.66/) | Separate NADI 2026 post-evaluation ensemble with its own benchmark protocol |
 
-The [rubric evidence guide](docs/course-submission.md#team-contributions) records each team member’s contributions.
+## Team contributions
+
+- **Ali Zbeeb** developed the data and evaluation workflow, led the E11 and KL-control studies, and integrated the results and manuscript.
+- **Fatima Karnib** developed AraBEST feature extraction, acoustic classifiers, layer-mixture and dialect-direction analyses, and contributed to the Casablanca audit.
+- **Haidar Madi** developed the pilot splits, MFCC/SVM baseline, text scaling, and fixed log-space fusion, and packaged the NADI ensemble.
