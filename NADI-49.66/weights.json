@@ -1,0 +1,83 @@
+{
+  "NADI-49.66-02-AraBEST.zip": {
+    "archive_sha256": "1dc3bd1a2681c9604d4daead833286699fde394df0c32340b9eb72ffa61101a3",
+    "files": {
+      "training/acoustic/models/layer20_shared_mean-seed490-step3000.pt": {
+        "packaged_bytes": 1016063,
+        "packaged_sha256": "b6afc6b5f9d5fe3e50a0d3d66f18560c06bd261ce7e74eb69be899e66ddda037",
+        "source_sha256": "b6afc6b5f9d5fe3e50a0d3d66f18560c06bd261ce7e74eb69be899e66ddda037"
+      },
+      "training/acoustic/models/layer20_shared_mean-seed491-step3000.pt": {
+        "packaged_bytes": 1016063,
+        "packaged_sha256": "ae4879d53f0734f80d212bd612e91269d14a333939fd3979980fffb5746d3a73",
+        "source_sha256": "ae4879d53f0734f80d212bd612e91269d14a333939fd3979980fffb5746d3a73"
+      },
+      "training/acoustic/models/layer20_shared_mean-seed492-step3000.pt": {
+        "packaged_bytes": 1016063,
+        "packaged_sha256": "f434c1dbb0493feb691a62e35ee4debf39af70b9d685ccf4ed47fcb7b55052ae",
+        "source_sha256": "f434c1dbb0493feb691a62e35ee4debf39af70b9d685ccf4ed47fcb7b55052ae"
+      },
+      "training/acoustic/models/train-only-zscore.npz": {
+        "packaged_bytes": 177404,
+        "packaged_sha256": "9d474c7ea790525d3cba260600f7fc7ccfb3fd7055936760b7b376f9e6733c35",
+        "source_sha256": "9d474c7ea790525d3cba260600f7fc7ccfb3fd7055936760b7b376f9e6733c35"
+      },
+      "training/multisource/checkpoints/full-arabest.pt": {
+        "packaged_bytes": 1237846678,
+        "packaged_sha256": "1e1e396d63bcc59641fe49e9f68abcfbf2a70b158cec8d315b279caefa6d9142",
+        "source_sha256": "fb8bd41bea3750ed1e3bb138e14714caf4f98ba4b7f2b57decc6160bc213a17d",
+        "verified_model_tensors": 787
+      }
+    }
+  },
+  "NADI-49.66-03-Cohere.zip": {
+    "archive_sha256": "2c6ef6711c563fbd9d809a12cbd79c9a3b17ad43a26d83b6377d0d002b5ad1e8",
+    "files": {
+      "training/benchmark-optimization/cohere/results/step-1200/model.pt": {
+        "packaged_bytes": 1890342690,
+        "packaged_sha256": "161d28a052ea6363dbd2fbcaa06953c14a0c0d67549c18dc723fa91fec285d9d",
+        "source_sha256": "161d28a052ea6363dbd2fbcaa06953c14a0c0d67549c18dc723fa91fec285d9d"
+      }
+    }
+  },
+  "NADI-49.66-04-Text.zip": {
+    "archive_sha256": "fac5f9f0bf9ed53f5c684e7c7b5692f0abab150dfc294fd89cd7d98a62f30948",
+    "files": {
+      "training/benchmark-optimization/lexical/stage-E/trainable.pt": {
+        "packaged_bytes": 151333479,
+        "packaged_sha256": "156177b8c85aa36504194d830437e32e7d90781e54ac85ff3234c8654314d11e",
+        "source_sha256": "156177b8c85aa36504194d830437e32e7d90781e54ac85ff3234c8654314d11e"
+      },
+      "training/benchmark-scale/external/model.joblib": {
+        "packaged_bytes": 23692376,
+        "packaged_sha256": "0b98fd44e223d543e8557adab435a8444d10912c8b88efc8a712b6a492ef274e",
+        "source_sha256": "0b98fd44e223d543e8557adab435a8444d10912c8b88efc8a712b6a492ef274e"
+      },
+      "training/benchmark-scale/jais32/linear.pt": {
+        "packaged_bytes": 1230749,
+        "packaged_sha256": "28f1421ef6625133bcf3758ef065c88fa258adaadd5dc11fbeb939599a35254f",
+        "source_sha256": "28f1421ef6625133bcf3758ef065c88fa258adaadd5dc11fbeb939599a35254f"
+      },
+      "training/benchmark-scale/jais32/nonlinear.pt": {
+        "packaged_bytes": 31507565,
+        "packaged_sha256": "6b4bc55275992a496ecf8bf66e6c632fba8b04e098bb9fce539c8cd31c766fad",
+        "source_sha256": "6b4bc55275992a496ecf8bf66e6c632fba8b04e098bb9fce539c8cd31c766fad"
+      },
+      "training/benchmark-scale/lexical/branch/trainable.pt": {
+        "packaged_bytes": 163927143,
+        "packaged_sha256": "4199b2ab82e359f3e9df999f16e8f424ac8ca5db67885cc9b66ac30b834808f1",
+        "source_sha256": "4199b2ab82e359f3e9df999f16e8f424ac8ca5db67885cc9b66ac30b834808f1"
+      },
+      "training/benchmark-scale/lexical/fusion/trainable.pt": {
+        "packaged_bytes": 163927143,
+        "packaged_sha256": "a40a4f86db2feeee31bb00284033dc098505ffb427427f4c43cbab258e4871b8",
+        "source_sha256": "a40a4f86db2feeee31bb00284033dc098505ffb427427f4c43cbab258e4871b8"
+      },
+      "training/text/candidates/whisper_tfidf_lahgtna/classifier.joblib": {
+        "packaged_bytes": 23784386,
+        "packaged_sha256": "ce1216a7ff15a8c8c9afec45a4569b4f83ca2d2c8382c9ce654872a4c3eabf7c",
+        "source_sha256": "ce1216a7ff15a8c8c9afec45a4569b4f83ca2d2c8382c9ce654872a4c3eabf7c"
+      }
+    }
+  }
+}
