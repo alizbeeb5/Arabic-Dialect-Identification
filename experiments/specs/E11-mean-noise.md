@@ -1,7 +1,8 @@
 # E11 ablation of mean shrinkage and training noise
 
 **Owner** Ali Zbeeb  
-**Status** Draft for MadryLab Batch 1  
+
+**Status** 1K run completed. Paired 4K follow-up pending.
 **Primary budget** 1,000 labeled ADI-20 clips
 
 ## Question
@@ -53,6 +54,8 @@ jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=-1 \
   --output E11-mean-noise.executed.ipynb --output-dir "$PWD/results/E11-mean-noise" \
   notebooks/research/ADI20_E11_Layer20_KL_Controls_Kaggle.ipynb
 ```
+
+Set `E11_SKIP_CORPUS_PROBE=1` to run the head comparison without the historical EXP-04 folds. The runner records an empty probe-fold list for that run.
 
 Set `E11_REFERENCE_RUN` to the absolute path to a completed Experiment 1 run directory containing `protocol.json` and the budget-specific predictions to include reference comparisons. The runner verifies the cohort, ordered draw hashes, and training configuration before using those predictions. Run with `E11_PREFLIGHT_ONLY=1` first to check cache coverage and fold assignment. If embeddings are missing, supply the compatible cache or use `E11_ENCODE_MISSING=1` with dataset access configured. Use `E11_BUDGETS=4000` for the nested follow-up.
 

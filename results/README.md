@@ -6,6 +6,8 @@ These results cover the completed E11 study, baselines, scaling, and diagnostic 
 
 The source-selected 128-dimensional VIB head with β = 0.01 beat its same-width β = 0 control on full Casablanca at each training size and seed. The largest mean difference was +10.07 macro-F1 points at 1K labels. Read the [E11 protocol, matched comparisons, and corpus diagnostic](e11-vib/README.md).
 
+On five fresh 1K Layer 20 draws, full VIB gained 3.43 macro-F1 points over the matched stochastic head. The deterministic mean penalty gained 3.10 points over its matched unpenalized head. See the [fresh Layer 20 replication](E11-replication/README.md), [factorial](E11-mean-noise/README.md), and [cluster follow-ups](../reports/madrylab_batch1.md). Run `python scripts/replay_e11.py` from the repository root to verify the main comparisons from the committed evidence.
+
 ## EXP-02 and EXP-04 probes
 
 Conformer layer 20 led the single-layer probes on 20-way ADI-20 development (0.8638 macro-F1).

@@ -1,7 +1,8 @@
 # E11 replication on frozen AraBEST Layer 20
 
 **Owner** Ali Zbeeb  
-**Status** Draft for MadryLab Batch 1  
+
+**Status** 1K run completed. Paired 4K follow-up pending.
 **Primary budget** 1,000 labeled ADI-20 training clips
 
 ## Question and hypothesis
@@ -62,6 +63,8 @@ jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=-1 \
   --output E11-replication.executed.ipynb --output-dir "$PWD/results/E11-replication" \
   notebooks/research/ADI20_E11_Layer20_KL_Controls_Kaggle.ipynb
 ```
+
+Set `E11_SKIP_CORPUS_PROBE=1` to run the head comparison without the historical EXP-04 folds. The runner records an empty probe-fold list for that run.
 
 Add `E11_PREFLIGHT_ONLY=1` to check the input coverage and archived folds before fitting. If preflight finds missing embeddings, supply compatible cached rows or use `E11_ENCODE_MISSING=1` with the project’s dataset access configured. The runner records feature-extraction time and peak CUDA memory when it encodes missing rows, and time and peak CUDA memory for each head fit. Cluster GPU-hour and memory estimates are pending the first measured run.
 
