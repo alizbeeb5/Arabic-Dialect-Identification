@@ -1,0 +1,712 @@
+{
+  "repositories": [
+    {
+      "repo": "Elyadata/AraBEST-RQ-300M-6k",
+      "revision": "dff453e2b5f72f76211a523b1050691967e5a59b",
+      "directory": "handoff/arabest",
+      "gated": false,
+      "card_license": null,
+      "files": [
+        {
+          "file": "README.md",
+          "bytes": 5333,
+          "algorithm": "git-blob-sha1",
+          "digest": "295245b7373d88540bd3a92ec398c952632908bd"
+        },
+        {
+          "file": "model.ckpt",
+          "bytes": 1237269115,
+          "algorithm": "sha256",
+          "digest": "2e9dc6347b93ed7b55c3847c68cfe25947ff4fe21aa7faa9fe5048f15c0ca35a"
+        },
+        {
+          "file": "normalizer.ckpt",
+          "bytes": 1917,
+          "algorithm": "sha256",
+          "digest": "30209fa89aad9f7fa007ea2ef17e33ba45c6eacbf7160b581d1946b49dfe6c04"
+        }
+      ]
+    },
+    {
+      "repo": "openai/whisper-large-v3",
+      "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+      "directory": "training/text/weights/whisper",
+      "gated": false,
+      "card_license": "apache-2.0",
+      "files": [
+        {
+          "file": "README.md",
+          "bytes": 21829,
+          "algorithm": "git-blob-sha1",
+          "digest": "f98e6afab120b2c8cc504933527659c5adcc6d30"
+        },
+        {
+          "file": "added_tokens.json",
+          "bytes": 34648,
+          "algorithm": "git-blob-sha1",
+          "digest": "1b33526d33aaa60d79f78ae8651dae50b730185a"
+        },
+        {
+          "file": "config.json",
+          "bytes": 1272,
+          "algorithm": "git-blob-sha1",
+          "digest": "14c6c8cf48b64ebb1cb8b637e2b0fab3a9774972"
+        },
+        {
+          "file": "generation_config.json",
+          "bytes": 3903,
+          "algorithm": "git-blob-sha1",
+          "digest": "f3294dfe3654ac4e362570867369ec48104af59f"
+        },
+        {
+          "file": "merges.txt",
+          "bytes": 493869,
+          "algorithm": "git-blob-sha1",
+          "digest": "6038932a2a1f09a66991b1c2adae0d14066fa29e"
+        },
+        {
+          "file": "model.safetensors",
+          "bytes": 3087130976,
+          "algorithm": "sha256",
+          "digest": "a8e94b85976e5864ba3e9525c7e6c83b2a1eca42d4b797a0c7c24d778e40fd95"
+        },
+        {
+          "file": "normalizer.json",
+          "bytes": 52666,
+          "algorithm": "git-blob-sha1",
+          "digest": "dd6ae819ad738ac1a546e9f9282ef325c33b9ea0"
+        },
+        {
+          "file": "preprocessor_config.json",
+          "bytes": 340,
+          "algorithm": "git-blob-sha1",
+          "digest": "931c77a740890c46365c7ae0c9d350ba3cca908f"
+        },
+        {
+          "file": "special_tokens_map.json",
+          "bytes": 2072,
+          "algorithm": "git-blob-sha1",
+          "digest": "3c18e97162d572f2b1d62e7e1c7b805f1be11dbe"
+        },
+        {
+          "file": "tokenizer.json",
+          "bytes": 2480617,
+          "algorithm": "git-blob-sha1",
+          "digest": "3a5e2ba63acdcac9a19ba56cf9bd27f185bfff61"
+        },
+        {
+          "file": "tokenizer_config.json",
+          "bytes": 282843,
+          "algorithm": "git-blob-sha1",
+          "digest": "06ffdc8308eae6bb7bd1fdd81e94b0a881a539ab"
+        },
+        {
+          "file": "vocab.json",
+          "bytes": 1036558,
+          "algorithm": "git-blob-sha1",
+          "digest": "0f3456460629e21d559c6daa23ab6ce3644e8271"
+        }
+      ]
+    },
+    {
+      "repo": "VARabi/NADI2024-baseline",
+      "revision": "65b3d251e04ef6ee34a528f1de572c6f57f73ab5",
+      "directory": "training/out-of-domain/lexical/assets/nadi24",
+      "gated": false,
+      "card_license": null,
+      "files": [
+        {
+          "file": "README.md",
+          "bytes": 5158,
+          "algorithm": "git-blob-sha1",
+          "digest": "07b57b94419d10a6bc8d90478f6be0cfb489e5b8"
+        },
+        {
+          "file": "config.json",
+          "bytes": 1625,
+          "algorithm": "git-blob-sha1",
+          "digest": "963b231f98c93f75dc9f14a59ad0c5ad4fbeeaf8"
+        },
+        {
+          "file": "pytorch_model.bin",
+          "bytes": 651493557,
+          "algorithm": "sha256",
+          "digest": "dfdc0c1e59c44aa5c55dfbb4b7e2c2e51ea6baf6eaa33a9311b10f3869f32879"
+        },
+        {
+          "file": "special_tokens_map.json",
+          "bytes": 125,
+          "algorithm": "git-blob-sha1",
+          "digest": "a8b3208c2884c4efb86e49300fdd3dc877220cdf"
+        },
+        {
+          "file": "tokenizer.json",
+          "bytes": 2691333,
+          "algorithm": "git-blob-sha1",
+          "digest": "eec4f4f09d87674cd85343d6a8596100b66d0932"
+        },
+        {
+          "file": "tokenizer_config.json",
+          "bytes": 394,
+          "algorithm": "git-blob-sha1",
+          "digest": "42046bd361a033a24264dc41de1fe6cafd68072f"
+        },
+        {
+          "file": "vocab.txt",
+          "bytes": 1099714,
+          "algorithm": "git-blob-sha1",
+          "digest": "d343b7b9b8071d9b7c43ba430feb53491b7fb5e9"
+        }
+      ]
+    },
+    {
+      "repo": "CAMeL-Lab/bert-base-arabic-camelbert-mix-did-madar-corpus26",
+      "revision": "0a6f7d73d22bfe014a029d4a29f60c3c31d85ad2",
+      "directory": "training/out-of-domain/lexical/assets/madar26",
+      "gated": false,
+      "card_license": "apache-2.0",
+      "files": [
+        {
+          "file": "README.md",
+          "bytes": 2989,
+          "algorithm": "git-blob-sha1",
+          "digest": "dac34e42e64727506a1558d8e83706517a4af27b"
+        },
+        {
+          "file": "config.json",
+          "bytes": 1435,
+          "algorithm": "git-blob-sha1",
+          "digest": "9bc0e7cbc2e6f34b8f0fca167b32c92004cab520"
+        },
+        {
+          "file": "pytorch_model.bin",
+          "bytes": 436459917,
+          "algorithm": "sha256",
+          "digest": "13993e45dfaa873d0e5d7bae7a92fded87bf6539c9ae8c10e4575097df07985e"
+        },
+        {
+          "file": "special_tokens_map.json",
+          "bytes": 112,
+          "algorithm": "git-blob-sha1",
+          "digest": "e7b0375001f109a6b8873d756ad4f7bbb15fbaa5"
+        },
+        {
+          "file": "tokenizer_config.json",
+          "bytes": 86,
+          "algorithm": "git-blob-sha1",
+          "digest": "f02053679c1de3ef3c8351e660a0622df03dc488"
+        },
+        {
+          "file": "vocab.txt",
+          "bytes": 304561,
+          "algorithm": "git-blob-sha1",
+          "digest": "3ec277e809dc7e4e988d8e393708deebbc4da0ee"
+        }
+      ]
+    },
+    {
+      "repo": "IFM/Jais-ASR",
+      "revision": "1323995fa189c479369a3929be0e95039eba5cba",
+      "directory": "handoff/jais-asr",
+      "gated": false,
+      "card_license": "apache-2.0",
+      "files": [
+        {
+          "file": ".gitattributes",
+          "bytes": 1637,
+          "algorithm": "git-blob-sha1",
+          "digest": "d8aaf79b83f6dbfe8862520b77565ab54fc5cd5c"
+        },
+        {
+          "file": "README.md",
+          "bytes": 37725,
+          "algorithm": "git-blob-sha1",
+          "digest": "81276bd9cf2f6f598ae0d9be93a0e685c5769530"
+        },
+        {
+          "file": "assets/jais-asr-benchmarks.png",
+          "bytes": 198712,
+          "algorithm": "sha256",
+          "digest": "ce1d3f46e75c076e1c2ff5b89132ef9d8c6e9b5a35150c442e5ba13025ada342"
+        },
+        {
+          "file": "chat_template.jinja",
+          "bytes": 5358,
+          "algorithm": "git-blob-sha1",
+          "digest": "0b5ca724289f518e0a7dec56828635228e874ced"
+        },
+        {
+          "file": "config.json",
+          "bytes": 2991,
+          "algorithm": "git-blob-sha1",
+          "digest": "9773468ae820c95c31d31ce06f45af66e988bb74"
+        },
+        {
+          "file": "configuration_jais_asr.py",
+          "bytes": 10356,
+          "algorithm": "git-blob-sha1",
+          "digest": "a4896b110ecfdc3d23525641eb50605bf824404b"
+        },
+        {
+          "file": "generation_config.json",
+          "bytes": 239,
+          "algorithm": "git-blob-sha1",
+          "digest": "08676d7e3721034a944004d4a02fea6f769a9f27"
+        },
+        {
+          "file": "language.py",
+          "bytes": 12298,
+          "algorithm": "git-blob-sha1",
+          "digest": "a0dba52e97641a64a3c2c34f1704c07f2f4e8c43"
+        },
+        {
+          "file": "model-00001-of-00003.safetensors",
+          "bytes": 4986988032,
+          "algorithm": "sha256",
+          "digest": "b9f7caef715ecce2a21525d7a8c2a7590bc39471367b77855cebee584a76103a"
+        },
+        {
+          "file": "model-00002-of-00003.safetensors",
+          "bytes": 4981009992,
+          "algorithm": "sha256",
+          "digest": "5cdcc7dcd97126d2e35054e61885cbed2126239f3917841c41a8d0aee6fdd988"
+        },
+        {
+          "file": "model-00003-of-00003.safetensors",
+          "bytes": 1468086312,
+          "algorithm": "sha256",
+          "digest": "e4e51007a0e2d8288eb14156e1eba1aabb7d5b8604f9a9ff3a985087744a9a6d"
+        },
+        {
+          "file": "model.safetensors.index.json",
+          "bytes": 79953,
+          "algorithm": "git-blob-sha1",
+          "digest": "1c5d19b7b9833213cf57d0b8f5821de1b06abb33"
+        },
+        {
+          "file": "modeling_jais_asr.py",
+          "bytes": 62529,
+          "algorithm": "git-blob-sha1",
+          "digest": "2790cf8eed46cda97f36a42d6cb4a5df6794d429"
+        },
+        {
+          "file": "pipeline_jais_asr.py",
+          "bytes": 8699,
+          "algorithm": "git-blob-sha1",
+          "digest": "522a92e53568352b8142d0f1024d501a7887b1e6"
+        },
+        {
+          "file": "postprocess.py",
+          "bytes": 15323,
+          "algorithm": "git-blob-sha1",
+          "digest": "3a263c1aee97311b62a1c6354e7f2884329357a0"
+        },
+        {
+          "file": "preprocessor_config.json",
+          "bytes": 335,
+          "algorithm": "git-blob-sha1",
+          "digest": "3815983fca45eb1fc6e0f9be7940c28925ead064"
+        },
+        {
+          "file": "processing_jais_asr.py",
+          "bytes": 18720,
+          "algorithm": "git-blob-sha1",
+          "digest": "b699c3528b6d31a92c697f3d6d8e1def6f3abdb9"
+        },
+        {
+          "file": "processor_config.json",
+          "bytes": 211,
+          "algorithm": "git-blob-sha1",
+          "digest": "2f2ea6aa2e03760152a79440eb731e07abd79788"
+        },
+        {
+          "file": "special_tokens_map.json",
+          "bytes": 458,
+          "algorithm": "git-blob-sha1",
+          "digest": "196ab87c1e909f241798ff90ffa1a55bc9a61430"
+        },
+        {
+          "file": "tokenizer.json",
+          "bytes": 20637248,
+          "algorithm": "sha256",
+          "digest": "7e0f10516f96686b52ae4831cd83d302fe4f9224342f937c8292d3db09903634"
+        },
+        {
+          "file": "tokenizer_config.json",
+          "bytes": 5966,
+          "algorithm": "git-blob-sha1",
+          "digest": "1771b34564a09d3b901afa8156c7a4a76b03cd30"
+        },
+        {
+          "file": "vllm_plugin/README.md",
+          "bytes": 5569,
+          "algorithm": "git-blob-sha1",
+          "digest": "5b8ce63ce0fb6e2cff49a6cbcf7e7ab9feb5bcd2"
+        },
+        {
+          "file": "vllm_plugin/jais_asr_vllm/__init__.py",
+          "bytes": 4133,
+          "algorithm": "git-blob-sha1",
+          "digest": "96f63c17574f15ab3edcfab80f1724e4d9908d2d"
+        },
+        {
+          "file": "vllm_plugin/jais_asr_vllm/api.py",
+          "bytes": 7650,
+          "algorithm": "git-blob-sha1",
+          "digest": "306e2e74744c4cc47552679e43949ceb24a223e5"
+        },
+        {
+          "file": "vllm_plugin/jais_asr_vllm/language.py",
+          "bytes": 12298,
+          "algorithm": "git-blob-sha1",
+          "digest": "a0dba52e97641a64a3c2c34f1704c07f2f4e8c43"
+        },
+        {
+          "file": "vllm_plugin/jais_asr_vllm/logitsprocs.py",
+          "bytes": 2160,
+          "algorithm": "git-blob-sha1",
+          "digest": "416dfb87322593e73639c307bc61ac1bbe0f10c3"
+        },
+        {
+          "file": "vllm_plugin/jais_asr_vllm/postprocess.py",
+          "bytes": 15323,
+          "algorithm": "git-blob-sha1",
+          "digest": "3a263c1aee97311b62a1c6354e7f2884329357a0"
+        },
+        {
+          "file": "vllm_plugin/jais_asr_vllm/vllm_model.py",
+          "bytes": 19243,
+          "algorithm": "git-blob-sha1",
+          "digest": "16a9fa66e7e861b43a9a7b77ef877ce265906a5a"
+        },
+        {
+          "file": "vllm_plugin/pyproject.toml",
+          "bytes": 739,
+          "algorithm": "git-blob-sha1",
+          "digest": "ec2e33dc720225bb471781e110ad800fc682717c"
+        }
+      ]
+    },
+    {
+      "repo": "CohereLabs/cohere-transcribe-arabic-07-2026",
+      "revision": "c3e911b42149bf7a1e53d5cef9878aee87515a23",
+      "directory": "training/benchmark-optimization/cohere/weights",
+      "gated": true,
+      "card_license": "apache-2.0",
+      "files": [
+        {
+          "file": ".gitattributes",
+          "bytes": 1633,
+          "algorithm": "git-blob-sha1",
+          "digest": "657fdb6bec8a300f590a5c35fc96f380a2b67da8"
+        },
+        {
+          "file": "README.md",
+          "bytes": 23121,
+          "algorithm": "git-blob-sha1",
+          "digest": "bdcbd55bc11582e882c3261fab63822fbf1d7daf"
+        },
+        {
+          "file": "config.json",
+          "bytes": 3420,
+          "algorithm": "git-blob-sha1",
+          "digest": "accb69f98a8f47eae1619ccee7414aac8fe4328e"
+        },
+        {
+          "file": "configuration_cohere_asr.py",
+          "bytes": 1713,
+          "algorithm": "git-blob-sha1",
+          "digest": "ecee4a2c56765e1d76de92fcce68d9679a5c03e8"
+        },
+        {
+          "file": "examples/sample1.wav",
+          "bytes": 113964,
+          "algorithm": "sha256",
+          "digest": "14ce25757caa30e7e39a8ec75cb05fdc7838e92ad0c6619e9c0697515779adaa"
+        },
+        {
+          "file": "examples/sample2.wav",
+          "bytes": 273108,
+          "algorithm": "sha256",
+          "digest": "3aa83364edea3da3d5e899bb82385db179d463b9e9f3676f4051be25a78bb022"
+        },
+        {
+          "file": "generation_config.json",
+          "bytes": 229,
+          "algorithm": "git-blob-sha1",
+          "digest": "85204c3c9045ec9585d6c1d2a7e1357557f983f1"
+        },
+        {
+          "file": "model.safetensors",
+          "bytes": 4131862976,
+          "algorithm": "sha256",
+          "digest": "404ff5dccd66b1985a06059b9d5ed970a676761c0821f9c10756db6e4a1910a5"
+        },
+        {
+          "file": "modeling_cohere_asr.py",
+          "bytes": 64647,
+          "algorithm": "git-blob-sha1",
+          "digest": "7055e12181392e4798d05a70c9eb68eb93909403"
+        },
+        {
+          "file": "normalizer.json",
+          "bytes": 52666,
+          "algorithm": "git-blob-sha1",
+          "digest": "dd6ae819ad738ac1a546e9f9282ef325c33b9ea0"
+        },
+        {
+          "file": "preprocessor_config.json",
+          "bytes": 131,
+          "algorithm": "git-blob-sha1",
+          "digest": "fc14ee1e20351f89d07da5e15897444ee4c12818"
+        },
+        {
+          "file": "processing_cohere_asr.py",
+          "bytes": 20568,
+          "algorithm": "git-blob-sha1",
+          "digest": "f9c3d61f4ca797fad526c266e38c9fd13944638e"
+        },
+        {
+          "file": "processor_config.json",
+          "bytes": 140,
+          "algorithm": "git-blob-sha1",
+          "digest": "84095bb3753423c38a58fcefad2612c09be5461c"
+        },
+        {
+          "file": "special_tokens_map.json",
+          "bytes": 4091,
+          "algorithm": "git-blob-sha1",
+          "digest": "c4a109a3143a087ca7ca8c122cb48ab73b5547a2"
+        },
+        {
+          "file": "tokenization_cohere_asr.py",
+          "bytes": 6623,
+          "algorithm": "git-blob-sha1",
+          "digest": "68bc856f63a64cf357ab4edd752f6a64d54b4aab"
+        },
+        {
+          "file": "tokenizer.json",
+          "bytes": 1816313,
+          "algorithm": "git-blob-sha1",
+          "digest": "87cef32848a773931b2ae42003d4dea25c7e4e38"
+        },
+        {
+          "file": "tokenizer.model",
+          "bytes": 492827,
+          "algorithm": "sha256",
+          "digest": "6d21e6a83b2d0d3e1241a7817e4bef8eb63bcb7cfe4a2675af9a35ff3bbf0e14"
+        },
+        {
+          "file": "tokenizer_config.json",
+          "bytes": 48003,
+          "algorithm": "git-blob-sha1",
+          "digest": "6072d9b482dfe704f52a8f61d7b24172097013ea"
+        }
+      ]
+    },
+    {
+      "repo": "UBC-NLP/MARBERTv2",
+      "revision": "fe88db9db8ccdb0c4e1627495f405c44a5f89066",
+      "directory": "training/text/weights/marbert",
+      "gated": false,
+      "card_license": null,
+      "files": [
+        {
+          "file": "README.md",
+          "bytes": 4040,
+          "algorithm": "git-blob-sha1",
+          "digest": "608919c95afcbd68fd6121cb846fe2328f9922b2"
+        },
+        {
+          "file": "config.json",
+          "bytes": 757,
+          "algorithm": "git-blob-sha1",
+          "digest": "143b35310851992da006611c1d7732c7c18223f7"
+        },
+        {
+          "file": "pytorch_model.bin",
+          "bytes": 654190940,
+          "algorithm": "sha256",
+          "digest": "5d34aca06d9ec233e8483478faec43cea7c819d1ea4f83fc99d9c8067dcf8bab"
+        },
+        {
+          "file": "special_tokens_map.json",
+          "bytes": 112,
+          "algorithm": "git-blob-sha1",
+          "digest": "e7b0375001f109a6b8873d756ad4f7bbb15fbaa5"
+        },
+        {
+          "file": "tokenizer_config.json",
+          "bytes": 439,
+          "algorithm": "git-blob-sha1",
+          "digest": "83477e7948c78f0e72167d294a4b859288743542"
+        },
+        {
+          "file": "vocab.txt",
+          "bytes": 1099714,
+          "algorithm": "git-blob-sha1",
+          "digest": "d343b7b9b8071d9b7c43ba430feb53491b7fb5e9"
+        }
+      ]
+    },
+    {
+      "repo": "inception42/Jais-3-32B",
+      "revision": "c87efc1f6d94b1f5152ba1d2220aa68cdcb5f4ed",
+      "directory": "training/benchmark-scale/jais32/weights",
+      "gated": false,
+      "card_license": "apache-2.0",
+      "files": [
+        {
+          "file": ".gitattributes",
+          "bytes": 1632,
+          "algorithm": "git-blob-sha1",
+          "digest": "f61cd7c5a06c37b1c52c22a8e1e71434f2a65435"
+        },
+        {
+          "file": "README.md",
+          "bytes": 82398,
+          "algorithm": "git-blob-sha1",
+          "digest": "67f82462cfb90627556573208bb993f45484c268"
+        },
+        {
+          "file": "assets/jais-3-32b-benchmarks.png",
+          "bytes": 628896,
+          "algorithm": "sha256",
+          "digest": "035cdb7e75692f29400c079af77a1fd9ad5fbfe3b3f4eb7fec636ef4cf308eef"
+        },
+        {
+          "file": "chat_template.jinja",
+          "bytes": 53345,
+          "algorithm": "git-blob-sha1",
+          "digest": "49cb123b2ccf6bdba07372a21c1f4d82abfa0a3f"
+        },
+        {
+          "file": "config.json",
+          "bytes": 1980,
+          "algorithm": "git-blob-sha1",
+          "digest": "05d7e5d4e782abc479723f833217be2b930ab01f"
+        },
+        {
+          "file": "configuration_k2_horizon.py",
+          "bytes": 3529,
+          "algorithm": "git-blob-sha1",
+          "digest": "a226e75a57a607f028a3129be1d5cda88ec36bea"
+        },
+        {
+          "file": "generation_config.json",
+          "bytes": 81,
+          "algorithm": "git-blob-sha1",
+          "digest": "1a96c073d351630d0cf6738b9825a9962890d0ea"
+        },
+        {
+          "file": "model-00000-of-00014.safetensors",
+          "bytes": 5132779728,
+          "algorithm": "sha256",
+          "digest": "78861c9c57320eb0b1dd3e9b763561083d38809cec970649537515780676c054"
+        },
+        {
+          "file": "model-00001-of-00014.safetensors",
+          "bytes": 5179967608,
+          "algorithm": "sha256",
+          "digest": "f10e34972d912a57e65516db2679c4f064b04d7f40766a59ec99145a2d0bdd6c"
+        },
+        {
+          "file": "model-00002-of-00014.safetensors",
+          "bytes": 5179967624,
+          "algorithm": "sha256",
+          "digest": "257b5858bb8aae58f684f55749caa9c1af62e448cfaf4990093c00758fe94831"
+        },
+        {
+          "file": "model-00003-of-00014.safetensors",
+          "bytes": 5179967624,
+          "algorithm": "sha256",
+          "digest": "159a9a8e26fb40c6cefe32b972e0329f52e868dd422a8e9c988f8f95c5449d94"
+        },
+        {
+          "file": "model-00004-of-00014.safetensors",
+          "bytes": 5179967624,
+          "algorithm": "sha256",
+          "digest": "9fd1e185728a7b3d4f7d482a1dc029f5f6d64555fc9d2246f6380da11e158470"
+        },
+        {
+          "file": "model-00005-of-00014.safetensors",
+          "bytes": 5179967624,
+          "algorithm": "sha256",
+          "digest": "63f069aa8068c493023be3b1de12639ada9ab7a1875fbe12546680aaba7aeb97"
+        },
+        {
+          "file": "model-00006-of-00014.safetensors",
+          "bytes": 5179967624,
+          "algorithm": "sha256",
+          "digest": "e6213dc1a1085e3833807724255d456a420378217400c1da97d6847692b0a764"
+        },
+        {
+          "file": "model-00007-of-00014.safetensors",
+          "bytes": 5179967624,
+          "algorithm": "sha256",
+          "digest": "e52c32e820674d64d50c1ae1d5c5d3fd3f7fe38829f063f9c974410aebc740a7"
+        },
+        {
+          "file": "model-00008-of-00014.safetensors",
+          "bytes": 5179967640,
+          "algorithm": "sha256",
+          "digest": "b7e6bd229d10a7d3514ecc981283c4952e6c39a564516d95b1d7ca18d197398f"
+        },
+        {
+          "file": "model-00009-of-00014.safetensors",
+          "bytes": 5179967640,
+          "algorithm": "sha256",
+          "digest": "84dbdbeed25cc90af1beeaf92e8939d2e018f9aead8659665fe2ad2f9087278c"
+        },
+        {
+          "file": "model-00010-of-00014.safetensors",
+          "bytes": 5179967640,
+          "algorithm": "sha256",
+          "digest": "d6de35b9a02a076c9c8cfd380a76e7e5a39a0a9111c17b0dbdd2a18fd8f6780e"
+        },
+        {
+          "file": "model-00011-of-00014.safetensors",
+          "bytes": 5368725552,
+          "algorithm": "sha256",
+          "digest": "56616edc1cdc3361636a7e09f2a6c1afb8ddd640b61c18bf02c4f3695dee67d7"
+        },
+        {
+          "file": "model-00012-of-00014.safetensors",
+          "bytes": 5326777256,
+          "algorithm": "sha256",
+          "digest": "6771ed71d6ece1bb03d67627fa09098b86b1704decf5b5c1a50f0949c188109b"
+        },
+        {
+          "file": "model-00013-of-00014.safetensors",
+          "bytes": 1930717816,
+          "algorithm": "sha256",
+          "digest": "8b5f42381c0ae4c638c004f3ac5d03b72535db0825fec56a60599a7103d305f8"
+        },
+        {
+          "file": "model.safetensors.index.json",
+          "bytes": 47725,
+          "algorithm": "git-blob-sha1",
+          "digest": "9eebdaa582212b1743da950d2da5f3fc6bad5521"
+        },
+        {
+          "file": "modeling_k2_horizon.py",
+          "bytes": 49535,
+          "algorithm": "git-blob-sha1",
+          "digest": "92a044df9327dc72505cc10a2903b6a220b8d0a7"
+        },
+        {
+          "file": "tokenizer.json",
+          "bytes": 29197477,
+          "algorithm": "sha256",
+          "digest": "2fa69519ff1ee3ee55ac50927b00058e88b9eb90802fabaf3c6b05804601c53b"
+        },
+        {
+          "file": "tokenizer_config.json",
+          "bytes": 253,
+          "algorithm": "git-blob-sha1",
+          "digest": "89e287197c36817940da96ce136ed1217212f420"
+        }
+      ]
+    }
+  ]
+}
